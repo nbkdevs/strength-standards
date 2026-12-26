@@ -18,3 +18,10 @@ For the full interactive charts by exact bodyweight class, visit [Strength Stand
 
 ## License
 MIT
+
+## Published Distributions & Mirrors
+
+- **RubyGems:** [strength_standards](https://rubygems.org/gems/strength_standards)
+- **Packagist (PHP):** [dotscalculator/strength-standards](https://packagist.org/packages/dotscalculator/strength-standards)
+- **Git Mirrors:** [GitLab](https://gitlab.com/nbkdevs/strength-standards) · [Bitbucket](https://bitbucket.org/nbkdevs/strength-standards) · [Codeberg](https://codeberg.org/nbkdevs/strength-standards)
+- **Parent Suite:** [DOTS Calculator](https://github.com/nbkdevs/dots-calculator)
