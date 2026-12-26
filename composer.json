@@ -1,0 +1,29 @@
+{
+  "name": "nbkdevs/strength-standards",
+  "description": "Powerlifting strength standards lookup library for Squat, Bench Press, Deadlift, Overhead Press, and Total by bodyweight and sex.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://dotscalculator.com/strength-standards",
+  "keywords": [
+    "powerlifting",
+    "strength-standards",
+    "squat",
+    "bench-press",
+    "deadlift",
+    "fitness"
+  ],
+  "authors": [
+    {
+      "name": "DOTS Calculator",
+      "homepage": "https://dotscalculator.com/strength-standards"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Nbkdevs\\StrengthStandards\\": "src/"
+    }
+  }
+}
