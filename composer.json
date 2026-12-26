@@ -1,5 +1,5 @@
 {
-  "name": "nbkdevs/strength-standards",
+  "name": "dotscalculator/strength-standards",
   "description": "Powerlifting strength standards lookup library for Squat, Bench Press, Deadlift, Overhead Press, and Total by bodyweight and sex.",
   "type": "library",
   "license": "MIT",
